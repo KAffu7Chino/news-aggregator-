@@ -1,0 +1,25 @@
+# Claude Code
+.claude/projects/
+.claude/sessions/
+.claude/telemetry/
+.claude/shell-snapshots/
+.claude/file-history/
+.claude/backups/
+.claude/session-env/
+.claude/tasks/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
