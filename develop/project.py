@@ -3,6 +3,7 @@ from bs4 import BeautifulSoup
 import json
 import time
 import random
+import re
 
 
 
@@ -40,7 +41,6 @@ def fetch_single(url):
 
 def clean_title(text):
     text = text.strip()
-    import re
     text = re.sub(r'^[·•●◆※→\s]+', '', text)  
     return text
 
